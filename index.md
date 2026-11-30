@@ -27,7 +27,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/sedatsenli/sedatsenli.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/sedatsenli/sedatsenli.github.io/tree/main/labs/lab09-sorting) |
 
-> Delete the rows of labs you did not do, and edit "What I built" in your own words.
+> own my own
 
 ---
 
@@ -50,6 +50,6 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ---
 
-## 💡 My favorite lab
+## 💡 My favorite lab 10
 
 *Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
